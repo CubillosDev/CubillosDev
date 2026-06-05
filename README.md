@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,100:302b63&height=130&section=header&text=Diego%20Cubillos&fontSize=42&fontColor=ffffff&fontAlignY=65&desc=Full%20Stack%20Developer&descSize=18&descAlignY=85&descColor=aaaacc" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,100:302b63&height=160&section=header&text=Diego%20Cubillos&fontSize=46&fontColor=ffffff&fontAlignY=55&desc=Full%20Stack%20Developer%20%C2%B7%20TypeScript%20%C2%B7%20React%20%C2%B7%20NestJS%20%C2%B7%20Flutter&descSize=15&descAlignY=75&descColor=9999bb" width="100%"/>
 
 <br/>
 
@@ -24,19 +24,36 @@ I build complete software products — from database design to user interface. I
   <tr>
     <td valign="top" align="center" width="25%">
       <b>Languages</b><br><br>
-      <img src="https://skillicons.dev/icons?i=ts,js,dart,python,java&perline=5" />
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" title="TypeScript"/>
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" title="JavaScript"/>
+      <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" title="Dart"/>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" title="Python"/>
+      <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" title="Java"/>
+      <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" title="SQL"/>
     </td>
     <td valign="top" align="center" width="25%">
       <b>Frontend</b><br><br>
-      <img src="https://skillicons.dev/icons?i=react,tailwind,vite,html,css&perline=5" />
+      <img src="https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=black" title="React 19"/>
+      <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" title="Tailwind CSS"/>
+      <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" title="Vite"/>
+      <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" title="HTML5"/>
+      <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" title="CSS3"/>
     </td>
     <td valign="top" align="center" width="25%">
       <b>Backend & DB</b><br><br>
-      <img src="https://skillicons.dev/icons?i=nestjs,nodejs,express,postgres,jest&perline=5" />
+      <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" title="NestJS"/>
+      <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" title="Node.js"/>
+      <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" title="Express.js"/>
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" title="PostgreSQL"/>
+      <img src="https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white" title="Jest"/>
+      <img src="https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black" title="Swagger"/>
     </td>
     <td valign="top" align="center" width="25%">
       <b>Mobile & Tools</b><br><br>
-      <img src="https://skillicons.dev/icons?i=flutter,git,linux,github&perline=5" />
+      <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" title="Flutter"/>
+      <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" title="Git"/>
+      <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" title="Linux"/>
+      <img src="https://img.shields.io/badge/ESLint-4B32C3?style=flat-square&logo=eslint&logoColor=white" title="ESLint"/>
     </td>
   </tr>
 </table>
@@ -51,11 +68,10 @@ I build complete software products — from database design to user interface. I
       <h3>Fleet Control System</h3>
       <p>Enterprise platform built end-to-end with three layers: REST API, React 19 web dashboard, and Flutter mobile app. Includes real-time GPS tracking, weekly budget management with photo receipts, and role-based access control.</p>
       <p>
-        <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white"/>
-        <img src="https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=black"/>
-        <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/>
-        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black"/>
+        <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" title="NestJS"/>
+        <img src="https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=black" title="React 19"/>
+        <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" title="Flutter"/>
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" title="PostgreSQL"/>
       </p>
       <p><b>60%</b> reduction in fleet supervision time &nbsp;·&nbsp; <b>100%</b> endpoint documentation</p>
     </td>
@@ -63,10 +79,10 @@ I build complete software products — from database design to user interface. I
       <h3>Hospital Equipment Management</h3>
       <p>Microservices architecture with a central API Gateway routing traffic between three independent services — inventory, maintenance and users — each with its own data layer and isolated business logic.</p>
       <p>
-        <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Sequelize-52B0E7?style=flat-square&logo=sequelize&logoColor=white"/>
-        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" title="Express.js"/>
+        <img src="https://img.shields.io/badge/Sequelize-52B0E7?style=flat-square&logo=sequelize&logoColor=white" title="Sequelize"/>
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" title="PostgreSQL"/>
+        <img src="https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white" title="Jest"/>
       </p>
       <p><b>Zero</b> unhandled errors in production testing &nbsp;·&nbsp; 3 decoupled services</p>
     </td>
@@ -78,19 +94,13 @@ I build complete software products — from database design to user interface. I
 ## GitHub Stats
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=CubillosDev&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CubillosDev&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=CubillosDev&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github&cache_seconds=1800" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CubillosDev&layout=compact&theme=tokyonight&hide_border=true&langs_count=6&cache_seconds=1800" />
 </div>
 
 <div align="center">
-  <img width="65%" src="https://github-readme-streak-stats.herokuapp.com/?user=CubillosDev&theme=tokyonight&hide_border=true" />
+  <img width="65%" src="https://streak-stats.demolab.com/?user=CubillosDev&theme=tokyonight&hide_border=true" />
 </div>
-
----
-
-## Certification
-
-**Scrum Fundamentals Certified (SFC)** &nbsp;·&nbsp; SCRUMstudy, November 2025 &nbsp;·&nbsp; [Verify credential](https://www.scrumstudy.com/certification/verify?type=SFC&number=1126291)
 
 ---
 
