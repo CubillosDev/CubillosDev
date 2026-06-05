@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,100:302b63&height=160&section=header&text=Diego%20Cubillos&fontSize=46&fontColor=ffffff&fontAlignY=55&desc=Full%20Stack%20Developer%20%C2%B7%20TypeScript%20%C2%B7%20React%20%C2%B7%20NestJS%20%C2%B7%20Flutter&descSize=15&descAlignY=75&descColor=9999bb" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,100:302b63&height=160&section=header&text=Hey,%20I'm%20Diego&fontSize=46&fontColor=ffffff&fontAlignY=55&desc=Full%20Stack%20Developer%20from%20Colombia&descSize=17&descAlignY=75&descColor=9999bb" width="100%"/>
 
 <br/>
 
@@ -14,11 +14,13 @@
 
 ---
 
-I build complete software products — from database design to user interface. I work across the full stack applying clean architecture, SOLID principles, and automated testing on projects with real users.
+I'm a Full Stack Developer based in Tunja, Colombia. I enjoy building complete products from scratch — designing the database, crafting the API, and polishing the UI. I care about writing clean, maintainable code and I'm always looking for ways to improve.
+
+Currently studying Systems Engineering at Universidad Santo Tomás while working on real projects with real users.
 
 ---
 
-## Tech Stack
+## Things I work with
 
 <table>
   <tr>
@@ -60,13 +62,13 @@ I build complete software products — from database design to user interface. I
 
 ---
 
-## Featured Projects
+## Some things I've built
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3>Fleet Control System</h3>
-      <p>Enterprise platform built end-to-end with three layers: REST API, React 19 web dashboard, and Flutter mobile app. Includes real-time GPS tracking, weekly budget management with photo receipts, and role-based access control.</p>
+      <p>A full platform for a transport company — REST API, React 19 web dashboard, and Flutter mobile app. Drivers track expenses with photos, supervisors follow every vehicle in real time on a single map.</p>
       <p>
         <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" title="NestJS"/>
         <img src="https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=black" title="React 19"/>
@@ -77,7 +79,7 @@ I build complete software products — from database design to user interface. I
     </td>
     <td width="50%" valign="top">
       <h3>Hospital Equipment Management</h3>
-      <p>Microservices architecture with a central API Gateway routing traffic between three independent services — inventory, maintenance and users — each with its own data layer and isolated business logic.</p>
+      <p>A microservices system for managing hospital equipment — three independent services for inventory, maintenance and users, each with its own data layer, connected through a central API Gateway.</p>
       <p>
         <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" title="Express.js"/>
         <img src="https://img.shields.io/badge/Sequelize-52B0E7?style=flat-square&logo=sequelize&logoColor=white" title="Sequelize"/>
@@ -106,7 +108,9 @@ I build complete software products — from database design to user interface. I
 
 <div align="center">
 
-*Tunja, Colombia &nbsp;·&nbsp; Available for remote work &nbsp;·&nbsp; Open to junior / mid Full Stack roles*
+*Feel free to reach out — always happy to connect.*
+
+<br/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:302b63,100:0f0c29&height=90&section=footer" width="100%"/>
 
